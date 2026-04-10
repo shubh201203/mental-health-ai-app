@@ -84,6 +84,9 @@ st.title("🧠 AI-Powered Mental Health Detection")
 
 st.sidebar.title("About Project")
 st.sidebar.info("AI-based Mental Health Detection using NLP & ML.\n\nModels Built: Naive Bayes, Logistic Regression, SVM.")
+st.sidebar.markdown("---")
+st.sidebar.markdown("👨‍💻 **Made by:** Shubh Sharma")
+st.sidebar.markdown("📚 **Course:** DWDM Project")
 
 st.write("Enter your thoughts and analyze your mental state using AI.")
 
@@ -207,4 +210,5 @@ st.pyplot(fig_acc)
 
 st.markdown("---")
 st.caption("🚀 Powered by Machine Learning + NLP Pipeline")
+st.caption("👨‍💻 **Made by Shubh Sharma | DWDM Project**")
 st.caption("⚠️ This is an AI-based prediction tool and not a medical diagnosis.")
